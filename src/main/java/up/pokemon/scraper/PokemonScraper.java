@@ -58,14 +58,14 @@ public class PokemonScraper {
                         if (cols.size() >= 9) {
                             try {
                                 String number = cols.get(0).text().trim().replaceAll("[^0-9]", "");
-                                String name = cols.get(1).text().trim();
-                                String hpText = cols.get(2).text().trim().replaceAll("[^0-9]", "");
-                                String attackText = cols.get(3).text().trim().replaceAll("[^0-9]", "");
-                                String defenseText = cols.get(4).text().trim().replaceAll("[^0-9]", "");
-                                String speedText = cols.get(5).text().trim().replaceAll("[^0-9]", "");
-                                String specialText = cols.get(6).text().trim().replaceAll("[^0-9]", "");
-                                String totalText = cols.get(7).text().trim().replaceAll("[^0-9]", "");
-                                String averageText = cols.get(8).text().trim().replaceAll("[^0-9.]+", "");
+                                String name = cols.get(2).text().trim();
+                                String hpText = cols.get(3).text().trim().replaceAll("[^0-9]", "");
+                                String attackText = cols.get(4).text().trim().replaceAll("[^0-9]", "");
+                                String defenseText = cols.get(5).text().trim().replaceAll("[^0-9]", "");
+                                String speedText = cols.get(6).text().trim().replaceAll("[^0-9]", "");
+                                String specialText = cols.get(7).text().trim().replaceAll("[^0-9]", "");
+                                String totalText = cols.get(8).text().trim().replaceAll("[^0-9]", "");
+                                String averageText = cols.get(9).text().trim().replaceAll("[^0-9.]+", "");
 
                                 if (number.isEmpty() || hpText.isEmpty() || attackText.isEmpty() ||
                                         defenseText.isEmpty() || speedText.isEmpty() || specialText.isEmpty() ||
