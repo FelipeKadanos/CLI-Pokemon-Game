@@ -5,6 +5,8 @@ public class Pokemon {
     private String tipo = "";
     private String raridade = "";
     private String cor = "";
+    private Afinidade afinidade;
+    private String alimentacao = "Picanha";
 
     public Pokemon() { }
 
@@ -41,5 +43,18 @@ public class Pokemon {
 
     public void setCor(String novoCor) {
         this.cor = novoCor;
+    }
+
+    public void setAfinidade(Afinidade novaAfinidade) {
+        this.afinidade = novaAfinidade;
+    }
+
+    public void alimentar(String alimento) {
+        if (alimento != alimentacao) {
+            this.atacarCoisas("VOCÊ!!");
+            System.out.println(nome + " so come: " + alimentacao);
+        } else {
+            System.out.println(nome + " esta comendo: " + alimento);
+        }
     }
 }

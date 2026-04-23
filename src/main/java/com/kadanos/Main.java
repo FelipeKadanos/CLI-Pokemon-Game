@@ -1,5 +1,6 @@
 package com.kadanos;
 
+import classes.Afinidade;
 import classes.Pokemon;
 
 public class Main {
@@ -32,5 +33,18 @@ public class Main {
          * Vou atacar: [OBJETO_A_SER_ATACADO] */
         desconhecido.atacarCoisas("Gengar");
         pikachu.atacarCoisas("Pokemon desconhecido");
+
+
+        
+        // Atividade 22/04/2026:
+        System.out.println(" ");
+        System.out.println("Entrega da atividade de 22/04/2026");
+        /* Implementando novas funcionalidades: */
+        Pokemon charizard = new Pokemon("Charizard","Raricimo");
+        System.out.println(" ");
+        charizard.setAfinidade(Afinidade.AGRESSIVO);
+        charizard.alimentar("lasanha");
+        System.out.println(" ");
+        charizard.alimentar("Picanha");
     }
 }
