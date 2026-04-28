@@ -2,6 +2,7 @@ package com.kadanos;
 
 import classes.Afinidade;
 import classes.Pokemon;
+import classes.Tigre;
 
 public class Main {
     public static void main(String[] args) {
@@ -46,5 +47,18 @@ public class Main {
         charizard.alimentar("lasanha");
         System.out.println(" ");
         charizard.alimentar("Picanha");
+
+        // Atividade 27/04/2026:
+        System.out.println(" ");
+        System.out.println("Entrega da atividade de 27/04/2026");
+        /* Diferença entre Private e Protected:
+        * Se os atributos da classe Animal forem declarados Private eles seram somente acessiveis pela classe Animal,
+        * Se os atributos forem declarados Protected eles podem ser acessados pela classe filha, a classe que faz o extends com Animal.
+        * O que é a super():
+        * É a referencia à classe pai, a classe que a classe atual realiza o extends, nesse caso super se referencia a Animal */
+
+        Tigre tigre = new Tigre();
+        tigre.atacarCoisas("pikachu");
+        tigre.emitirSom("rugido!");
     }
 }

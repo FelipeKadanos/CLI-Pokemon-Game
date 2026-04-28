@@ -1,10 +1,7 @@
 package classes;
 
-public class Pokemon {
+public class Pokemon extends Animal{
     private String nome = "-Pokemon desconhecido-";
-    private String tipo = "";
-    private String raridade = "";
-    private String cor = "";
     private Afinidade afinidade;
     private String alimentacao = "Picanha";
 
@@ -22,11 +19,11 @@ public class Pokemon {
         this.nome = nome; this.tipo = tipo; this.raridade = raridade;
     }
 
+    @Override
     public void atacarCoisas(String coisaAtacavel) {
         System.out.println(this.nome);
         if (this.tipo != "") System.out.println("Tipo: " + this.tipo);
-        System.out.println("Vou atacar: " + coisaAtacavel);
-        System.out.println(" ");
+        super.atacarCoisas(coisaAtacavel);
     }
 
     public void setNome(String novoNome) {
@@ -56,5 +53,12 @@ public class Pokemon {
         } else {
             System.out.println(nome + " esta comendo: " + alimento);
         }
+    }
+
+    @Override
+    public void emitirSom(String som) {
+        System.out.println(this.nome);
+        if (this.tipo != "") System.out.println("Tipo: " + this.tipo);
+        super.emitirSom(som);
     }
 }
